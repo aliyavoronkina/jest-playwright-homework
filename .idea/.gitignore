@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+jest/node_modules/
+playwright/node_modules/
+
+# Coverage reports
+jest/coverage/
+coverage/
+
+# Playwright
+playwright-report/
+test-results/
+playwright/.cache/
+playwright/.local-browsers/
+
+# Sensitive data
+user.js
+*.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

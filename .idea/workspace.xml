@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="91ce12f8-1b66-4148-b259-f7baa868b491" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/7.3.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/jest/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/jest/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/jest/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/jest/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/jest/test/unit/sortByName.test.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwright/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwright/NetologyTest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwright/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwright/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwright/tests/App.spec.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwright/user.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="397Nq3rdXJUxXGIKirIamJpTiJS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/atleu/OneDrive/Desktop/7.3"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\atleu\OneDrive\Desktop\7.3\playwright" />
+      <recent name="C:\Users\atleu\OneDrive\Desktop\7.3\playwright\tests" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="91ce12f8-1b66-4148-b259-f7baa868b491" name="Changes" comment="" />
+      <created>1770043337241</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770043337241</updated>
+    </task>
+    <servers />
+  </component>
+</project>
