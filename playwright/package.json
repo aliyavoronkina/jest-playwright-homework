@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "playwright"
+    "test": "playwright test",
+    "test:auth": "playwright test tests/auth.spec.js --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
   },
   "author": "",
   "license": "ISC",
